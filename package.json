@@ -1,0 +1,21 @@
+{
+  "name": "opti-brass",
+  "version": "1.0.0",
+  "description": "AI Content Improvement Advisor for Small Business",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": ["content", "seo", "ai", "small-business", "conversion"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "openai": "^4.20.1",
+    "url-parse": "^1.5.10"
+  }
+}
